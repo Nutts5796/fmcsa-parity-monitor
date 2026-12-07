@@ -1,24 +1,24 @@
 {
- "runAt": "2026-11-30T19:52:06.098Z",
+ "runAt": "2026-12-07T20:25:37.889Z",
  "logiparityVersion": "1.2.1",
  "datasets": {
-  "companyCensus": "2026-11-30T12:52:04+00:00",
+  "companyCensus": "2026-12-07T12:08:12+00:00",
   "smsCensus": "2026-11-13T07:13:44+00:00"
  },
  "states": {
   "IA": {
    "exitCode": 1,
    "serverCounts": {
-    "az4n-8mr2 where phy_state='IA'": 58147,
-    "az4n-8mr2 where phy_state='IA' AND status_code='A'": 26856,
+    "az4n-8mr2 where phy_state='IA'": 58171,
+    "az4n-8mr2 where phy_state='IA' AND status_code='A'": 26855,
     "kjg3-diqy where phy_state='IA'": 25824
    },
    "entities": {
     "census_api_vs_csv": {
      "reference": "api",
      "counts": {
-      "api": 58147,
-      "csv": 58147
+      "api": 58171,
+      "csv": 58171
      },
      "findings": 0,
      "byType": {},
@@ -27,22 +27,22 @@
       {
        "name": "active_count",
        "values": {
-        "api": 26856,
-        "csv": 26856
+        "api": 26855,
+        "csv": 26855
        }
       },
       {
        "name": "power_units_total",
        "values": {
-        "api": 700194,
-        "csv": 700194
+        "api": 702019,
+        "csv": 702019
        }
       },
       {
        "name": "drivers_total",
        "values": {
-        "api": 225483,
-        "csv": 225483
+        "api": 226088,
+        "csv": 226088
        }
       }
      ],
@@ -52,45 +52,45 @@
      "reference": "sms",
      "counts": {
       "sms": 25824,
-      "census": 26856
+      "census": 26855
      },
-     "findings": 5007,
+     "findings": 5414,
      "byType": {
       "aggregate_mismatch": 3,
-      "field_mismatch": 3738,
-      "missing_in_source": 117,
-      "extra_in_source": 1149
+      "field_mismatch": 4084,
+      "missing_in_source": 148,
+      "extra_in_source": 1179
      },
      "byField": {
-      "hazmat": 1697,
-      "power_units": 1172,
-      "mcs150_date": 342,
-      "mcs150_mileage": 167,
-      "mcs150_mileage_year": 163,
-      "total_drivers": 136,
-      "phy_zip": 38,
-      "carrier_operation": 23
+      "hazmat": 1695,
+      "power_units": 1215,
+      "mcs150_date": 455,
+      "total_drivers": 188,
+      "mcs150_mileage": 220,
+      "mcs150_mileage_year": 228,
+      "phy_zip": 51,
+      "carrier_operation": 32
      },
      "aggregates": [
       {
        "name": "carrier_count",
        "values": {
         "sms": 25824,
-        "census": 26856
+        "census": 26855
        }
       },
       {
        "name": "power_units_total",
        "values": {
         "sms": 551815,
-        "census": 558822
+        "census": 560610
        }
       },
       {
        "name": "drivers_total",
        "values": {
         "sms": 139010,
-        "census": 133343
+        "census": 131945
        }
       }
      ],
@@ -98,96 +98,96 @@
       {
        "field": "hazmat",
        "kind": "value_mapping",
-       "count": 1678,
-       "summary": "1,678 of 25,718 carriers with hazmat flag N in SMS census API (monthly) show Y in Company Census CSV export (active only); 23,942 match. Likely a lagging update or a different definition of the field."
+       "count": 1676,
+       "summary": "1,676 of 25,718 carriers with hazmat flag N in SMS census API (monthly) show Y in Company Census CSV export (active only); 23,913 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "power_units",
        "kind": "number_change",
-       "count": 171,
-       "summary": "171 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
+       "count": 185,
+       "summary": "185 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
       },
       {
        "field": "power_units",
        "kind": "number_change",
-       "count": 136,
-       "summary": "136 power units values in Company Census CSV export (active only) are 1 where SMS census API (monthly) has 0. Repeated numeric values differ between sources."
-      },
-      {
-       "field": "power_units",
-       "kind": "number_change",
-       "count": 45,
-       "summary": "45 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 0. Repeated numeric values differ between sources."
-      },
-      {
-       "field": "power_units",
-       "kind": "number_change",
-       "count": 44,
-       "summary": "44 power units values in Company Census CSV export (active only) are 4 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+       "count": 134,
+       "summary": "134 power units values in Company Census CSV export (active only) are 1 where SMS census API (monthly) has 0. Repeated numeric values differ between sources."
       },
       {
        "field": "mcs150_mileage_year",
        "kind": "value_mapping",
-       "count": 34,
-       "summary": "34 of 5,516 carriers with mileage year 2024 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 5,425 match. Likely a lagging update or a different definition of the field."
+       "count": 53,
+       "summary": "53 of 5,516 carriers with mileage year 2024 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 5,395 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "power_units",
        "kind": "number_change",
-       "count": 34,
-       "summary": "34 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
+       "count": 46,
+       "summary": "46 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 0. Repeated numeric values differ between sources."
+      },
+      {
+       "field": "power_units",
+       "kind": "number_change",
+       "count": 42,
+       "summary": "42 power units values in Company Census CSV export (active only) are 4 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
       },
       {
        "field": "mcs150_mileage_year",
        "kind": "value_mapping",
-       "count": 30,
-       "summary": "30 of 4,287 carriers with mileage year 2025 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 4,229 match. Likely a lagging update or a different definition of the field."
-      },
-      {
-       "field": "power_units",
-       "kind": "number_change",
-       "count": 30,
-       "summary": "30 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+       "count": 40,
+       "summary": "40 of 2,038 carriers with mileage year 2023 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 1,961 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "mcs150_mileage_year",
        "kind": "value_mapping",
-       "count": 25,
-       "summary": "25 of 2,038 carriers with mileage year 2023 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 1,982 match. Likely a lagging update or a different definition of the field."
+       "count": 38,
+       "summary": "38 of 4,287 carriers with mileage year 2025 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 4,213 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "power_units",
        "kind": "number_change",
-       "count": 21,
-       "summary": "21 power units values in Company Census CSV export (active only) are 6 where SMS census API (monthly) has 3. Repeated numeric values differ between sources."
+       "count": 35,
+       "summary": "35 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
       },
       {
-       "field": "hazmat",
+       "field": "power_units",
+       "kind": "number_change",
+       "count": 31,
+       "summary": "31 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+      },
+      {
+       "field": "mcs150_mileage_year",
        "kind": "value_mapping",
-       "count": 19,
-       "summary": "19 of 106 carriers with hazmat flag Y in SMS census API (monthly) show N in Company Census CSV export (active only); 68 match. Likely a lagging update or a different definition of the field."
+       "count": 26,
+       "summary": "26 of 5,516 carriers with mileage year 2024 in SMS census API (monthly) show 2025 in Company Census CSV export (active only); 5,395 match. Likely a lagging update or a different definition of the field."
+      },
+      {
+       "field": "mcs150_mileage_year",
+       "kind": "value_mapping",
+       "count": 23,
+       "summary": "23 of 8,253 carriers with mileage year 0 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 8,186 match. Likely a lagging update or a different definition of the field."
       }
      ]
     }
    },
    "coverage": {
-    "explained": 2600,
-    "needsReview": 2407
+    "explained": 2751,
+    "needsReview": 2663
    }
   },
   "VT": {
    "exitCode": 1,
    "serverCounts": {
-    "az4n-8mr2 where phy_state='VT'": 8385,
-    "az4n-8mr2 where phy_state='VT' AND status_code='A'": 2367,
+    "az4n-8mr2 where phy_state='VT'": 8387,
+    "az4n-8mr2 where phy_state='VT' AND status_code='A'": 2369,
     "kjg3-diqy where phy_state='VT'": 2290
    },
    "entities": {
     "census_api_vs_csv": {
      "reference": "api",
      "counts": {
-      "api": 8385,
-      "csv": 8385
+      "api": 8387,
+      "csv": 8387
      },
      "findings": 0,
      "byType": {},
@@ -196,22 +196,22 @@
       {
        "name": "active_count",
        "values": {
-        "api": 2367,
-        "csv": 2367
+        "api": 2369,
+        "csv": 2369
        }
       },
       {
        "name": "power_units_total",
        "values": {
-        "api": 124446,
-        "csv": 124446
+        "api": 124542,
+        "csv": 124542
        }
       },
       {
        "name": "drivers_total",
        "values": {
-        "api": 25890,
-        "csv": 25890
+        "api": 25874,
+        "csv": 25874
        }
       }
      ],
@@ -221,45 +221,45 @@
      "reference": "sms",
      "counts": {
       "sms": 2290,
-      "census": 2367
+      "census": 2369
      },
-     "findings": 790,
+     "findings": 851,
      "byType": {
       "aggregate_mismatch": 3,
-      "field_mismatch": 684,
-      "extra_in_source": 90,
-      "missing_in_source": 13
+      "field_mismatch": 741,
+      "extra_in_source": 93,
+      "missing_in_source": 14
      },
      "byField": {
-      "power_units": 122,
+      "power_units": 135,
       "hazmat": 471,
-      "mcs150_date": 40,
-      "mcs150_mileage": 15,
-      "mcs150_mileage_year": 14,
-      "total_drivers": 17,
-      "phy_zip": 2,
-      "carrier_operation": 3
+      "mcs150_date": 57,
+      "mcs150_mileage": 21,
+      "mcs150_mileage_year": 20,
+      "total_drivers": 29,
+      "carrier_operation": 6,
+      "phy_zip": 2
      },
      "aggregates": [
       {
        "name": "carrier_count",
        "values": {
         "sms": 2290,
-        "census": 2367
+        "census": 2369
        }
       },
       {
        "name": "power_units_total",
        "values": {
         "sms": 10786,
-        "census": 11341
+        "census": 11442
        }
       },
       {
        "name": "drivers_total",
        "values": {
         "sms": 11423,
-        "census": 11454
+        "census": 11435
        }
       }
      ],
@@ -268,37 +268,49 @@
        "field": "hazmat",
        "kind": "value_mapping",
        "count": 467,
-       "summary": "467 of 2,274 carriers with hazmat flag N in SMS census API (monthly) show Y in Company Census CSV export (active only); 1,796 match. Likely a lagging update or a different definition of the field."
+       "summary": "467 of 2,274 carriers with hazmat flag N in SMS census API (monthly) show Y in Company Census CSV export (active only); 1,795 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "power_units",
        "kind": "number_change",
-       "count": 26,
-       "summary": "26 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
+       "count": 30,
+       "summary": "30 power units values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
       },
       {
        "field": "mcs150_mileage_year",
        "kind": "value_mapping",
-       "count": 6,
-       "summary": "6 of 602 carriers with mileage year 2024 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 590 match. Likely a lagging update or a different definition of the field."
+       "count": 7,
+       "summary": "7 of 602 carriers with mileage year 2024 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 588 match. Likely a lagging update or a different definition of the field."
+      },
+      {
+       "field": "total_drivers",
+       "kind": "number_change",
+       "count": 7,
+       "summary": "7 total drivers values in Company Census CSV export (active only) are 2 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
       },
       {
        "field": "power_units",
        "kind": "number_change",
+       "count": 6,
+       "summary": "6 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+      },
+      {
+       "field": "carrier_operation",
+       "kind": "value_mapping",
        "count": 5,
-       "summary": "5 power units values in Company Census CSV export (active only) are 3 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+       "summary": "5 of 1,652 carriers with carrier operation A in SMS census API (monthly) show C in Company Census CSV export (active only); 1,635 match. Likely a lagging update or a different definition of the field."
+      },
+      {
+       "field": "mcs150_mileage_year",
+       "kind": "value_mapping",
+       "count": 5,
+       "summary": "5 of 278 carriers with mileage year 2023 in SMS census API (monthly) show 2025 in Company Census CSV export (active only); 268 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "hazmat",
        "kind": "value_mapping",
        "count": 4,
        "summary": "4 of 16 carriers with hazmat flag Y in SMS census API (monthly) show N in Company Census CSV export (active only); 10 match. Likely a lagging update or a different definition of the field."
-      },
-      {
-       "field": "mcs150_mileage_year",
-       "kind": "value_mapping",
-       "count": 4,
-       "summary": "4 of 278 carriers with mileage year 2023 in SMS census API (monthly) show 2025 in Company Census CSV export (active only); 270 match. Likely a lagging update or a different definition of the field."
       },
       {
        "field": "power_units",
@@ -319,29 +331,17 @@
        "summary": "4 power units values in Company Census CSV export (active only) are 6 where SMS census API (monthly) has 4. Repeated numeric values differ between sources."
       },
       {
-       "field": "carrier_operation",
+       "field": "mcs150_mileage_year",
        "kind": "value_mapping",
        "count": 3,
-       "summary": "3 of 1,652 carriers with carrier operation A in SMS census API (monthly) show C in Company Census CSV export (active only); 1,639 match. Likely a lagging update or a different definition of the field."
-      },
-      {
-       "field": "power_units",
-       "kind": "number_change",
-       "count": 3,
-       "summary": "3 power units values in Company Census CSV export (active only) are 4 where SMS census API (monthly) has 1. Repeated numeric values differ between sources."
-      },
-      {
-       "field": "power_units",
-       "kind": "number_change",
-       "count": 3,
-       "summary": "3 power units values in Company Census CSV export (active only) are 4 where SMS census API (monthly) has 2. Repeated numeric values differ between sources."
+       "summary": "3 of 278 carriers with mileage year 2023 in SMS census API (monthly) show 2026 in Company Census CSV export (active only); 268 match. Likely a lagging update or a different definition of the field."
       }
      ]
     }
    },
    "coverage": {
-    "explained": 545,
-    "needsReview": 245
+    "explained": 567,
+    "needsReview": 284
    }
   }
  }
